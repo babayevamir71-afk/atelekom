@@ -1,0 +1,588 @@
+body {
+  background-color: white;
+}
+
+.navbar {
+  position: sticky;
+  top: 50px;
+  z-index: 10;
+}
+.top-bar {
+  position: sticky;
+  top: 0px;
+  z-index: 10;
+}
+a:hover {
+  transition: 0.3s;
+}
+a:hover {
+  transform: scale(1.05);
+}
+.search-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 200px;
+}
+
+.container-fluid {
+  justify-content: center;
+  gap: 24px;
+}
+.shop {
+  background-color: rgb(224, 62, 62);
+  color: white;
+  width: 80px;
+  height: 33px;
+  text-align: center;
+  text-decoration: none;
+  padding: 0px 12px;
+  margin-left: 8px;
+  margin-top: 5px;
+  border-radius: 4px;
+  font-size: 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.navbar-brand{
+    font-size: 30px;
+    font-weight: bold;
+}
+.top-bar {
+  background-color: rgb(0, 0, 0);
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+  width: 100%;
+  height: 50px;
+  font-size: 14px;
+}
+
+.top-bar a {
+  color: white;
+  margin-left: 6px;
+}
+
+.login {
+  background-color: rgb(224, 62, 62);
+  color: white;
+  width: 80px;
+  height: 35px;
+  text-align: center;
+  text-decoration: none;
+  padding: 0px 12px;
+  margin-left: 8px;
+  border-radius: 4px;
+  font-size: 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.search-form .form-control {
+  width: 210px;
+  font-size: 13px;
+  background-color: rgb(245, 245, 245);
+  border: none;
+}
+.searchbtn {
+    background-color: rgba(0, 0, 0, 0);
+    border-color: rgba(0, 0, 0, 0); 
+}
+.navbar .active {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.868);
+  padding-bottom: 3px;
+  border-radius: 0px;
+}
+.signup {
+  color: black;
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+.signup img {
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+}
+.signup-form {
+  width: 400px;
+  margin: 0px auto;
+}
+.signup-form h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.signupbtn {
+  background-color: rgb(224, 62, 62);
+  border-color: rgb(224, 62, 62);
+  color: white;
+  width: 100%;
+  height: 55px;
+  margin-top: 15px;
+}
+.signup-form p {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 20px;
+}
+.signup-form p a {
+  color: rgb(224, 62, 62);
+  text-decoration: none;
+}
+.signup-form .form-field i {
+  display: none;
+  position: absolute;
+  top: 38px;
+  right: 12px;
+}
+.signup-form .bi-check-lg {
+  color: rgb(25, 135, 84);
+}
+.signup-form .bi-exclamation-circle {
+  color: rgb(224, 62, 62);
+}
+.signup-form .error {
+  color: rgb(224, 62, 62);
+  margin: 10px 0px 0px;
+}
+.signup-form .valid-feedback {
+  display: block;
+  visibility: hidden;
+}
+.user {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  color: black;
+}
+.user i {
+  font-size: 24px;
+  color: black;
+}
+.user a {
+  text-decoration: none;
+}
+.user .bi-cart {
+  margin-right: 10px;
+}
+#indikiname {
+  color: black;
+}
+.profile-card {
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(220, 220, 220);
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+}
+.profile-card img {
+  width: 170px;
+  height: 170px;
+  border: 3px solid rgb(224, 62, 62);
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+.profile-card .card-body {
+  border: none;
+  flex-grow: 0;
+  align-items: center;
+  padding: 0px;
+}
+.profile-card .card-title {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+}
+.profile-card .card-text {
+  color: rgb(224, 62, 62);
+}
+.profile-form h1 {
+  color: rgb(224, 62, 62);
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.savebtn {
+  background-color: rgb(224, 62, 62);
+  border-color: rgb(224, 62, 62);
+  color: white;
+  width: 100%;
+  height: 45px;
+  margin-top: 10px;
+}
+#message {
+  text-align: center;
+  margin-top: 10px;
+}
+.home {
+  color: black;
+}
+.hero {
+  background-color: black;
+}
+.hero img {
+  height: 600px;
+}
+.title {
+  width: 1200px;
+  margin: 70px auto 30px;
+}
+.title span {
+  color: rgb(224, 62, 62);
+  font-size: 14px;
+  font-weight: bold;
+  border-left: 14px solid rgb(224, 62, 62);
+  padding: 5px 10px;
+}
+.title h2 {
+  font-size: 32px;
+  margin-top: 20px;
+}
+.collection {
+  width: 1200px;
+  margin: 0px auto;
+}
+.collection .card {
+  border: none;
+  border-radius: 0px;
+  margin-bottom: 20px;
+}
+.collection .card-img {
+  height: 290px;
+  object-fit: cover;
+  border-radius: 0px;
+}
+.collection .big .card-img {
+  height: 600px;
+  background-color: rgb(245, 245, 247);
+  padding: 145px 0px;
+}
+.collection .card-img-overlay {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 30px;
+}
+.collection .card-title {
+  font-size: 28px;
+}
+.collection .aksessuar {
+  background-color: rgb(250, 250, 250);
+  padding: 0px 192px;
+}
+.collection a {
+  color: black;
+  font-size: 14px;
+}
+.promotion {
+  background: linear-gradient(to right, rgb(255, 255, 255), rgb(229, 182, 79));
+}
+.promotion img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+}
+.promotion-text {
+  padding: 90px 70px;
+}
+.promotion-text span {
+  color: rgb(240, 45, 45);
+  font-size: 14px;
+}
+.promotion-text h2 {
+  font-size: 40px;
+}
+.time {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.time div {
+  font-size: 12px;
+  text-align: center;
+}
+.time b {
+  display: block;
+  background-color: white;
+  width: 60px;
+  padding: 10px 0px;
+  font-size: 26px;
+}
+.blackbutton {
+  background-color: black;
+  border-color: black;
+  color: white;
+  width: 150px;
+}
+.special {
+  background-color: rgb(0, 0, 0);
+  color: white;
+  height: 520px;
+  text-align: center;
+}
+.special h2 {
+  font-size: 70px;
+  font-weight: 200;
+}
+.special p {
+  color: rgb(145, 145, 145);
+}
+.special img {
+  height: 520px;
+}
+.whitebutton {
+  color: white;
+  border-color: white;
+}
+.feedback-title {
+  color: rgb(224, 62, 62);
+  text-align: center;
+  font-size: 36px;
+  margin-top: 80px;
+  margin-bottom: 40px;
+}
+.feedback {
+  width: 1200px;
+  margin: 0px auto;
+}
+.feedback .card {
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+}
+.feedback .pink {
+  background-color: rgb(242, 190, 190);
+}
+.feedback .card-title {
+  color: rgb(224, 62, 62);
+}
+.feedback i {
+  color: rgb(224, 62, 62);
+  font-size: 28px;
+}
+.products {
+  margin-bottom: 100px;
+}
+.products .card {
+  border: none;
+  border-radius: 0px;
+  background-color: rgb(245, 245, 245);
+}
+.products .card-img-top {
+  height: 340px;
+  object-fit: cover;
+  border-radius: 0px;
+}
+.products .card-body {
+  border: none;
+  padding: 30px;
+}
+.products .card-title {
+  font-size: 28px;
+  font-weight: 300;
+}
+.products .card-text {
+  color: rgb(130, 130, 130);
+  font-size: 14px;
+}
+.products .dark {
+  background-color: rgb(44, 44, 44);
+  color: white;
+}
+.products .dark .card-body {
+  color: white;
+}
+.footer {
+  background-color: black;
+  color: white;
+  padding: 60px 40px 20px;
+  font-size: 14px;
+}
+.footer h5 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.footer a {
+  color: white;
+  justify-content: flex-start;
+}
+.footer i {
+  font-size: 20px;
+  margin-right: 15px;
+}
+.footer .form-control {
+  background-color: black;
+  color: white;
+  border-radius: 0px;
+}
+.copyright {
+  color: rgb(130, 130, 130);
+  text-align: center;
+  font-size: 14px;
+  margin-top: 60px;
+}
+.page {
+  color: black;
+  width: 1200px;
+  margin: 50px auto 80px;
+}
+.page h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.redbutton {
+  background-color: rgb(224, 62, 62);
+  border-color: rgb(224, 62, 62);
+  color: white;
+}
+.yellowbutton {
+  background-color: rgb(255, 193, 7);
+  border-color: rgb(255, 193, 7);
+  color: black;
+}
+.ulduz {
+  color: rgb(255, 193, 7);
+}
+.error {
+  color: rgb(224, 62, 62);
+  margin-top: 15px;
+}
+.sidebar h3 {
+  font-size: 24px;
+  margin-top: 25px;
+}
+.sidebar .list-group-item {
+  border: none;
+  padding: 5px 10px;
+  font-weight: bold;
+}
+#sirala {
+  width: 260px;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+.shoplist .card {
+  border: none;
+}
+.shoplist .card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.shoplist .card-body {
+  border: none;
+  padding: 15px 0px;
+}
+.shoplist .card-title {
+  font-size: 16px;
+  height: 40px;
+}
+.shoplist .blackbutton {
+  width: 100%;
+}
+.qiymet {
+  color: rgb(224, 62, 62);
+}
+#productimg {
+  max-height: 500px;
+}
+.delivery {
+  margin-top: 15px;
+}
+.delivery .list-group-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+.delivery i {
+  font-size: 32px;
+}
+.page .table {
+  margin-top: 20px;
+}
+.table img {
+  height: 70px;
+  margin-right: 15px;
+}
+.say {
+  width: 80px;
+}
+.total {
+  width: 400px;
+  margin-top: 50px;
+  margin-left: auto;
+}
+.checkout .card {
+  margin-bottom: 20px;
+}
+.cards {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.cards .badge {
+  font-size: 14px;
+  padding: 8px 14px;
+}
+.newproduct {
+  width: 500px;
+}
+.newproduct h1 {
+  text-align: center;
+}
+#preview {
+  display: none;
+  width: 100%;
+  margin-bottom: 20px;
+}
+.haqqimizda {
+  border-radius: 10px;
+}
+.stepper {
+  margin-top: 50px;
+}
+.elaqe {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.elaqebasliq {
+  font-size: 20px;
+  font-weight: 500;
+  margin-left: 20px;
+  margin-bottom: 0px;
+}
+.elaqe i {
+  background-color: rgb(224, 62, 62);
+  color: white;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  padding: 13px;
+}
+.kontakt {
+  height: 480px;
+  padding: 39px;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+}
+.kontakt .form-control {
+  background-color: rgb(245, 245, 245);
+  border: none;
+}
+#mesaj {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+#sendbutton {
+  display: flex;
+  width: 180px;
+  height: 45px;
+  margin-left: auto;
+}

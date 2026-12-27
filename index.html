@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelekom</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div class="top-bar">
+        Yeni il endirimi! Bütün elektronikaya 40% endirim və pulsuz çatdırılma <a href="shop.html">İndi al</a>
+    </div>
+    <nav class="navbar  md:navbar-expand" data-bs-theme="light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Atelekom</a>
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="#">Ev</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="contect.html">Kontakt</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="./haqqimizda.html">Haqqımızda</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="signup.html">Qeydiyyat</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link shop"  href="shop.html">Mağaza</a>
+      </li>
+    </ul>
+    <form class="d-flex search-form" role="search" action="shop.html">
+      <input class="form-control me-2" type="search" id="navsearch" placeholder="Nə axtarırsan?" aria-label="Search"/>
+        <button class="btn-solid searchbtn btn-icon theme-secondary" type="submit" id="searchbutton">
+           <i class="bi bi-search"></i>
+        </button>
+    </form>
+    <li class="nav-item" id="loginitem">
+        <a class="nav-link login" href="login.html">Giriş</a>
+    </li>
+    <div class="user" id="user">
+      <a href="cart.html"><i class="bi bi-cart"></i></a>
+      <a href="profile.html"><i class="bi bi-person-circle"></i></a>
+      <a href="profile.html" id="indikiname"></a>
+      <a class="nav-link login" href="index.html" id="logoutbutton">Çıxış</a>
+    </div>
+  </div>
+</nav>
+
+<div class="home" data-bs-theme="light">
+  <div class="hero text-center">
+    <img src="images/hero.jpg" alt="iPhone 18 Pro">
+  </div>
+
+  <div class="title">
+    <span>Seçilmişlər</span>
+    <h2>Koleksiyalar</h2>
+  </div>
+  <div class="row g-5 collection">
+    <div class="col-6">
+      <div class="card big">
+        <img src="images/headband.png" class="card-img" alt="Headband">
+        <div class="card-img-overlay">
+          <h5 class="card-title">Yekə qulaqcıqlar</h5>
+          <a href="shop.html">Koleksiya <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="col-6">
+      <div class="card">
+        <img src="images/earbuds.png" class="card-img" alt="Earbuds">
+        <div class="card-img-overlay">
+          <h5 class="card-title">Qulaqcıqlar</h5>
+          <a href="shop.html">Koleksiya <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/accessories.jpg" class="card-img aksessuar" alt="Accessories">
+        <div class="card-img-overlay">
+          <h5 class="card-title">Aksessuarlar</h5>
+          <a href="shop.html">Koleksiya <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="title">
+    <span>Seçilmişlər</span>
+    <h2>Endirim</h2>
+  </div>
+  <div class="row g-0 promotion">
+    <div class="col-6">
+      <img src="./promotion.png" alt="Promotion">
+    </div>
+    <div class="col-6 promotion-text">
+      <span>YENİ İL</span>
+      <h2>40% ENDİRİM</h2>
+      <p>Minlərlə elektronik əşyalar</p>
+      <p>Bitməyinə az qalıb:</p>
+      <div class="time">
+        <div><b class="timer gun">01</b>Gün</div>
+        <div><b class="timer saat">23</b>Saat</div>
+        <div><b class="timer deqiqe">21</b>Dəqiqə</div>
+        <div><b class="timer saniye">32</b>Saniyə</div>
+      </div>
+      <a href="shop.html" class="btn-solid theme-primary blackbutton">İndi al</a>
+    </div>
+  </div>
+
+  <div class="title">
+    <span>Məhsullarımız</span>
+    <h2>Xüsusi təklif</h2>
+  </div>
+  <div class="row g-0 align-items-center special">
+    <div class="col-6">
+      <p>Ən yeni iPhone</p>
+      <h2>iPhone 18 <b>Pro MAX</b></h2>
+      <p>Son model telefonlarla ATelekom Qarşınızda</p>
+      <a href="shop.html" class="btn-outline theme-secondary whitebutton">İndi al</a>
+    </div>
+    <div class="col-6">
+      <img src="images/iphone.jpg" alt="iPhone 18 Pro">
+    </div>
+  </div>
+
+  <h2 class="feedback-title">Müştəri rəyləri</h2>
+  <div class="row row-cols-3 g-5 feedback">
+    <div class="col">
+      <div class="card h-100">
+        <div class="card-body">
+          <i class="bi bi-quote"></i>
+          <h5 class="card-title">Anonim</h5>
+          <p class="card-text">Şikayət axtarıram tapa bilmirəm gördüyüm ən gözəl saytdır hərkəsədə tövsüyələrimi çatdırıram.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 pink">
+        <div class="card-body">
+          <i class="bi bi-quote"></i>
+          <h5 class="card-title">Anonim</h5>
+          <p class="card-text">Web saytına atak eləmək istədim sonra web saytının gözəlliyindən fikrimi də, karyeramı da dəyişdirdim.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <div class="card-body">
+          <i class="bi bi-quote"></i>
+          <h5 class="card-title">Anonim</h5>
+          <p class="card-text">Heç bəyənmədim. Gördüyüm ən mükəmməl saytdır, heç bir mənfi xüsusiyyət görə bilmirəm.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="title">
+    <span>Məhsullarımız</span>
+    <h2>Ən yeni məhsullar</h2>
+  </div>
+  <div class="contains-inline">
+    <div class="card-group products">
+      <div class="card">
+        <img src="images/watch.png" class="card-img-top" alt="Apple Watch Series 12">
+        <div class="card-body">
+          <h5 class="card-title">Apple Watch Series 12</h5>
+          <p class="card-text">Sağlamlığını və idmanını izləyən ən yeni Apple Watch.</p>
+          <a href="shop.html" class="btn-outline theme-secondary">İndi al</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/ipad.png" class="card-img-top" alt="iPad Pro M5">
+        <div class="card-body">
+          <h5 class="card-title">iPad Pro M5</h5>
+          <p class="card-text">M5 çipi, 11 və 13 düymlük ekran. Dərs və iş üçün rahatdır.</p>
+          <a href="shop.html" class="btn-outline theme-secondary">İndi al</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/samsung.jpg" class="card-img-top" alt="Galaxy Z Fold8 Ultra">
+        <div class="card-body">
+          <h5 class="card-title">Galaxy Z Fold8 Ultra</h5>
+          <p class="card-text">Samsung-un ən yeni qatlanan telefonu. Açanda planşet kimi olur. Plansız planşet</p>
+          <a href="shop.html" class="btn-outline theme-secondary">İndi al</a>
+        </div>
+      </div>
+      <div class="card dark">
+        <img src="images/macbook.jpg" class="card-img-top" alt="MacBook Pro M6">
+        <div class="card-body">
+          <h5 class="card-title">MacBook Pro M6</h5>
+          <p class="card-text">M6 çipi ilə 14 düymlük güclü notebook.</p>
+          <a href="shop.html" class="btn-outline theme-secondary whitebutton">İndi al</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="row row-cols-5">
+    <div class="col mb-3">
+      <h5>Atelekom</h5>
+      <p>Abunə ol</p>
+      <p>İlk sifarişə 10% endirim qazan</p>
+      <input type="email" class="form-control" placeholder="Emailini yaz">
+    </div>
+    <div class="col mb-3">
+      <h5>Dəstək</h5>
+      <p>Bakı, Azərbaycan</p>
+      <p>babayevamir7@gmail.com</p>
+      <p>055 647 01 62</p>
+    </div>
+    <div class="col mb-3">
+      <h5>Hesab</h5>
+      <ul class="nav flex-column">
+        <li class="nav-item mb-2"><a href="profile.html" class="nav-link p-0">Hesabım</a></li>
+        <li class="nav-item mb-2"><a href="login.html" class="nav-link p-0">Giriş / Qeydiyyat</a></li>
+        <li class="nav-item mb-2"><a href="cart.html" class="nav-link p-0">Səbət</a></li>
+        <li class="nav-item mb-2"><a href="shop.html" class="nav-link p-0">Mağaza</a></li>
+      </ul>
+    </div>
+    <div class="col mb-3">
+      <h5>Linklər</h5>
+      <ul class="nav flex-column">
+        <li class="nav-item mb-2"><a href="#" class="nav-link p-0">Məxfilik</a></li>
+        <li class="nav-item mb-2"><a href="#" class="nav-link p-0">İstifadə qaydaları</a></li>
+        <li class="nav-item mb-2"><a href="#" class="nav-link p-0">Suallar</a></li>
+        <li class="nav-item mb-2"><a href="contect.html" class="nav-link p-0">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="col mb-3">
+      <h5>Tətbiqi yüklə </h5>
+      <p>Yeni istifadəçilərə 15% endirim </p>
+      <i class="bi bi-facebook"></i>
+      <i class="bi bi-twitter"></i>
+      <i class="bi bi-instagram"></i>
+      <i class="bi bi-linkedin"></i>
+    </div>
+  </div>
+  <p class="copyright">Copyright Atelekom 2026. Bütün hüquqlar qorunur</p>
+</footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="./script.js"></script>
+    
+    <script src="./sayac.js"></script>
+</body>
+</html>
